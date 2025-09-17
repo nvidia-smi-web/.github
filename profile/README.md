@@ -2,7 +2,7 @@
 
 | Light | Dark |
 | --- | --- |
-| ![Light UI](https://github.com/nvidia-smi-web/dashboard/raw/refs/heads/main/assets/light.jpg) | ![Dark UI](https://github.com/nvidia-smi-web/dashboard/raw/refs/heads/main/assets/dark.jpg) |
+| ![Light UI](https://github.com/nvidia-smi-web/dashboard/raw/refs/heads/main/assets/light.png) | ![Dark UI](https://github.com/nvidia-smi-web/dashboard/raw/refs/heads/main/assets/dark.png) |
 
 There are two parts of this project.
 
