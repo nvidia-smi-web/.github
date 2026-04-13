@@ -15,7 +15,7 @@ authentication and configurable URL prefixes. It’s container‑friendly and in
 
 ### [dashboard](https://github.com/nvidia-smi-web/dashboard) run on the web server to show the GPU metrics
 
-A Next.js 14 dashboard that aggregates GPU status from multiple servers via a secure proxy API, then visualizes per‑server and per‑GPU 
+A Next.js 16 dashboard that aggregates GPU status from multiple servers via a secure proxy API, then visualizes per‑server and per‑GPU 
 metrics with process tables. It supports optional email code login with JWT, Redis‑backed verification and access logging, and runs as 
 a Dockerized standalone build. Designed for responsive, dark‑mode‑friendly monitoring in clusters, it reads from deployed agents and 
 presents smooth charts with configurable UI elements.
